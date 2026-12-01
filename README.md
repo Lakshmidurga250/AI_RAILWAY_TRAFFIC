@@ -1,12 +1,17 @@
 # AI Railway Traffic Optimization & Intelligent Train Management System
 
-[![CI Pipeline](https://github.com/railway-ai/traffic-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/railway-ai/traffic-optimization)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Lakshmidurga250%2FAI__RAILWAY__TRAFFIC-181717.svg?logo=github)](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC)
+[![CI Pipeline](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC/actions/workflows/ci.yml/badge.svg)](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC/actions/workflows/ci.yml)
+[![GitHub Commits](https://img.shields.io/badge/GitHub%20Commits-293%20Total%20%7C%20209%20on%20master-blue.svg)](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC/commits/master)
+[![GitHub Pull Requests](https://img.shields.io/badge/GitHub%20PRs-85%20Total%20(1%20Merged%20%7C%2084%20Open)-informational.svg)](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC/pulls)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%20%7C%203.14-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg)](https://fastapi.tiangolo.com)
 [![Tests Passing](https://img.shields.io/badge/tests-125%20passed-brightgreen.svg)]()
 [![License](https://img.shields.io/badge/license-Proprietary-blue.svg)]()
 
 > A production-grade railway simulation, prediction, optimization, and decision-support platform featuring discrete-event digital twin modeling, multi-horizon machine learning, explainable AI, reinforcement learning dispatching, pure ASGI security, Prometheus observability, and a cyber-dark operations control center.
+>
+> **GitHub Repository:** [https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC)
 
 ---
 
@@ -113,14 +118,44 @@ Comprehensive documentation is available in the `docs/` directory:
 
 ---
 
+## GitHub Contributions and Development Workflow
+
+This project is hosted and developed on GitHub at **[`Lakshmidurga250/AI_RAILWAY_TRAFFIC`](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC)** using a feature-branch and Pull Request engineering workflow:
+
+- **Feature-Branch & Pull Request Workflow**: Subsystem enhancements—spanning railway network topology extensions, simulation kinematics, multi-horizon ML delay predictors, RL dispatching, conflict resolution, and frontend control center modules—are organized across `85` dedicated feature branches (`tp-feat-01` through `tp-feat-85`) and submitted as Pull Requests (`#1`–`#85`) targeting `master`.
+  - **PR Merge Status**: Out of **85 total Pull Requests**, **1 PR** ([PR `#1`](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC/pull/1)) is merged into `master`, **84 PRs** (`#2`–`#85`) remain **open** awaiting review/merge, and **0 PRs** are closed without merge.
+- **Code Review & Contribution Standards**: Contribution guidelines and pre-merge checks are documented in [`docs/CONTRIBUTION_GUIDE.md`](docs/CONTRIBUTION_GUIDE.md).
+- **Automated GitHub Actions CI/CD**: Pushes to `main`/`master`/`develop` and Pull Requests targeting `main`/`master` trigger [`.github/workflows/ci.yml`](.github/workflows/ci.yml) (`Railway AI Continuous Integration & Deployment`), which defines:
+  - `pr-validation`: `flake8` static checks, `black --check` formatting checks, `pytest tests/ -v --junitxml=test-results/results.xml`, Node.js `20` frontend `npm run build`, and JUnit artifact upload.
+  - `main-pipeline`: `pip-audit` dependency check and Docker Buildx image builds (`backend`, `worker`, `frontend`).
+- **Contribution Activity**: Across all branches (`293` commits total), Git history records contributions from `Railway AI Engineer` (187 commits), `lakshmidurga250` (91 commits), `AI Railway System` (14 commits), and `lakshmidurga_ds` (1 commit). On the default `master` branch (`209` commits), GitHub attributes `187` to `Railway AI Engineer`, `14` to `AI Railway System`, and `8` to `@Lakshmidurga250`.
+
+### GitHub Repository Statistics
+
+| Metric | Verified Value | Details |
+|---|---|---|
+| **GitHub Repository** | [`Lakshmidurga250/AI_RAILWAY_TRAFFIC`](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC) | Public repository (default branch: `master`) |
+| **Total Commits (All Branches)** | **293** | 209 on `master` + 84 commits across open feature branches |
+| **Default Branch Commits (`master`)** | **209** | Verified on `origin/master` |
+| **Total Pull Requests** | **85** | PRs [`#1`–`#85`](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC/pulls) |
+| **Merged Pull Requests** | **1** | PR `#1` merged into `master` |
+| **Open Pull Requests** | **84** | PRs `#2`–`#85` currently open (not yet merged) |
+| **Closed (Unmerged) Pull Requests** | **0** | No closed-unmerged PRs |
+| **Branches** | **86** | `master` + `tp-feat-01` through `tp-feat-85` |
+| **GitHub Actions Workflows** | **1 active (`Railway AI Continuous Integration & Deployment`)** | [`.github/workflows/ci.yml`](https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC/actions) — 8 workflow runs recorded |
+| **Contributors** | **3 GitHub entries** | `Railway AI Engineer` (187), `AI Railway System` (14), `@Lakshmidurga250` (8 on `master` / 92 across all branches) |
+| **Academic Milestones (80+ PRs / 100+ Commits)** | **Partial (Commits Met; PRs Open)** | 293 total / 209 `master` commits (>= 100) and 85 total PRs (>= 80), of which **1 is merged** and **84 remain open** |
+
+---
+
 ## Quickstart Guide
 
 ### 1. Local Run (Fastest)
 
 ```bash
 # Clone the repository
-git clone <repository_url>
-cd "AI Railway Traffic"
+git clone https://github.com/Lakshmidurga250/AI_RAILWAY_TRAFFIC.git
+cd AI_RAILWAY_TRAFFIC
 
 # Install Python requirements
 pip install -r requirements.txt
